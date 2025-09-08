@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Newsletter-App</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      /* Custom fonts or overrides */
+      body {
+          font-family: 'Inter', sans-serif;
+          background-color: #ffffff;
+          color: #1f2937; /* Gray 800 */
+      }
+      a:focus-visible {
+        outline: 2px solid #059669; /* green-600 */
+        outline-offset: 2px;
+      }
+      /* Custom scrollbar for testimonials */
+      .scrollbar-hide::-webkit-scrollbar {
+        display: none;
+      }
+      .scrollbar-hide {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+    </style>
+</head>
+<body class="antialiased">
+
+  <!-- Navbar -->
+  <header class="container mx-auto px-6 py-5 flex items-center justify-between">
+    <a href="#" class="text-green-600 font-extrabold text-xl md:text-2xl tracking-tight select-none">
+      NEWSLETTER<span class="text-black font-normal"></span>
+    </a>
+    <nav class="hidden md:flex gap-8 text-gray-700 font-medium text-sm lg:text-base">
+      <a href="#how-it-works" class="hover:text-green-600 transition">How it works</a>
+      <a href="#why-newsletter" class="hover:text-green-600 transition text-green-600 font-semibold">Why NewsletterApp?</a>
+      <a href="#pricing" class="hover:text-green-600 transition">Pricing</a>
+      <a href="#blog" class="hover:text-green-600 transition">Blog</a>
+    </nav>
+    <a href="#" class="hidden md:inline-block border border-green-600 text-green-600 rounded-full px-6 py-1.5 font-semibold hover:bg-green-600 hover:text-white transition">LOGIN</a>
+    <!-- Mobile Menu Button -->
+    <button id="mobile-menu-btn" class="md:hidden focus:outline-none" aria-label="Open menu">
+      <svg class="w-6 h-6 text-green-600" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+  </header>
+
+  <!-- Mobile Menu (hidden by default) -->
+  <nav id="mobile-menu" class="hidden absolute top-0 left-0 right-0 bg-white shadow-md z-20 p-6 font-medium text-gray-700">
+    <ul class="flex flex-col gap-5">
+      <li><a href="#how-it-works" class="block hover:text-green-600">How it works</a></li>
+      <li><a href="#why-newsletter" class="block text-green-600 font-semibold hover:text-green-700">Why NewsletterApp?</a></li>
+      <li><a href="#pricing" class="block hover:text-green-600">Pricing</a></li>
+      <li><a href="#blog" class="block hover:text-green-600">Blog</a></li>
+      <li><a href="#" class="inline-block border border-green-600 text-green-600 rounded-full px-6 py-1.5 font-semibold text-center hover:bg-green-600 hover:text-white transition">LOGIN</a></li>
+    </ul>
+  </nav>
+
+  <main class="max-w-7xl mx-auto px-6">
+
+    <!-- Hero Section -->
+    <section aria-label="Main banner with newsletter reading illustration and CTA" class="flex flex-col-reverse lg:flex-row items-center gap-10 lg:gap-20 mt-12 mb-24">
+      <div class="lg:w-1/2 max-w-lg text-center lg:text-left">
+        <h1 class="text-3xl sm:text-4xl font-extralight mb-4 leading-snug">
+          Bring back the joy of <br /> <span class="font-semibold">reading newsletters</span>
+        </h1>
+        <p class="text-green-700 font-semibold mb-8 text-sm sm:text-base leading-relaxed">
+          Discover, subscribe and manage all your email newsletters in one place.
+        </p>
+        <button class="bg-green-600 text-white rounded-full px-8 py-3 font-semibold hover:bg-green-700 transition" type="button">TRY FOR FREE</button>
+      </div>
+      <div class="lg:w-1/2 flex justify-center">
+        <img 
+          src="img/Frame.png" 
+          alt="Illustration in flat style showing a person standing next to a giant computer screen with a scrolling newsletter and a credit card" 
+          class="max-w-full h-auto drop-shadow-lg" 
+          onerror="this.style.display='none'" />
+      </div>
+    </section>
+
+    <!-- Why Newsletter - Features section -->
+    <section id="why-newsletter" aria-label="Why Newsletter-App features" class="mb-28">
+      <h2 class="text-center text-xl sm:text-2xl font-semibold mb-2">
+        Why Newsletter-App? How to enjoy your feed?
+      </h2>
+      <p class="text-center text-green-600 font-semibold text-sm sm:text-base mb-10">Be ready for an amazing experience.</p>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-16 max-w-5xl mx-auto">
+        <article class="flex flex-col gap-2">
+          <h3 class="font-semibold flex items-center gap-2">
+            <span class="w-1.5 h-6 bg-green-600 inline-block"></span> Kill The Spam
+          </h3>
+          <p class="text-gray-600 text-sm sm:text-base">Use Newsletter email to subscribe to newsletters. Win the battle against spam. Earn more time for a joyful reading.</p>
+        </article>
+
+        <article class="flex flex-col gap-2">
+          <h3 class="font-semibold flex items-center gap-2">
+            <span class="w-1.5 h-6 bg-green-600 inline-block"></span> One-Click Unsubscribe
+          </h3>
+          <p class="text-gray-600 text-sm sm:text-base">Don’t like what you’re reading? Remove the feed and never see it again.</p>
+        </article>
+
+        <article class="flex flex-col gap-2">
+          <h3 class="font-semibold flex items-center gap-2">
+            <span class="w-1.5 h-6 bg-green-600 inline-block"></span> Be part of Newsletter community
+          </h3>
+          <p class="text-gray-600 text-sm sm:text-base">Join top experts for a chat on the topics and trends that matter to you.</p>
+        </article>
+
+        <article class="flex flex-col gap-2">
+          <h3 class="font-semibold flex items-center gap-2">
+            <span class="w-1.5 h-6 bg-green-600 inline-block"></span> Control Your Feed
+          </h3>
+          <p class="text-gray-600 text-sm sm:text-base">Group newsletters into folders, create labels, quickly mark as read and update the appearance.</p>
+        </article>
+
+        <article class="flex flex-col gap-2">
+          <h3 class="font-semibold flex items-center gap-2">
+            <span class="w-1.5 h-6 bg-green-600 inline-block"></span> Discover Newsletters
+          </h3>
+          <p class="text-gray-600 text-sm sm:text-base">Browse through your interests and find the ultimate content. Inspire yourself!</p>
+        </article>
+
+        <article class="flex flex-col gap-2">
+          <h3 class="font-semibold flex items-center gap-2">
+            <span class="w-1.5 h-6 bg-green-600 inline-block"></span> Enjoy Newsletter
+          </h3>
+          <p class="text-gray-600 text-sm sm:text-base">No ads and spam in this app. Take reading and sharing to the next level with Letterbox.</p>
+        </article>
+      </div>
+
+      <div class="mt-14 flex justify-center">
+        <img 
+          src="img/Frame (1).png" 
+          alt="Illustration in flat style showing a person with megaphone emerging from a tablet, surrounded by paper planes and mail icons, symbolizing newsletter community and communication" 
+          class="max-w-full h-auto drop-shadow-xl" 
+          onerror="this.style.display='none'" />
+      </div>
+    </section>
+
+    <!-- Why Newsletter-App description -->
+    <section aria-label="Why Newsletter-App description highlight" class="max-w-4xl mx-auto mb-24 text-center">
+      <h3 class="font-bold text-lg uppercase mb-4">WHY NEWSLETTER-APP?</h3>
+      <p class="mb-8 text-gray-700">
+        Newsletter-App is a brand new application for newsletters reading. With Newsletter-App, you will have the chance to bring back the joy of newsletter reading. There are no ads, no spam emails and...
+      </p>
+      <button class="bg-green-600 text-white rounded-full px-7 py-2 font-semibold hover:bg-green-700 transition">READ MORE</button>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section aria-label="Testimonials" class="bg-amber-50 py-12 px-6 mb-28">
+      <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10 text-center">
+        <figure class="bg-white rounded-md p-6 shadow-sm">
+          <p class="text-gray-600 mb-6 text-sm sm:text-base">Lorem ipsum dolor sit amet, adhuc nulla definiebas mei ad, ei doming aperiam delicata est. Lorem ipsum dolor sit amet.</p>
+          <figcaption class="font-semibold text-xs sm:text-sm text-green-600">BUSINESS DEVELOPMENT</figcaption>
+          <p class="font-normal text-gray-900 tracking-wide mb-3">a g e n u s</p>
+          <svg width="150" height="55" fill="none" aria-hidden="true" class="mx-auto opacity-20"><text x="0" y="45" fill="#a1a1aa" font-size="60" font-family="sans-serif">“”</text></svg>
+        </figure>
+        <figure class="bg-white rounded-md p-6 shadow-sm">
+          <p class="text-gray-600 mb-6 text-sm sm:text-base">Lorem ipsum dolor sit amet, adhuc nulla definiebas mei ad, ei doming aperiam delicata est. Lorem ipsum dolor sit amet.</p>
+          <figcaption class="font-semibold text-xs sm:text-sm text-green-600">DIGITAL MARKETING</figcaption>
+          <p class="font-normal text-gray-900 tracking-wide mb-3">a g e n u s</p>
+          <svg width="150" height="55" fill="none" aria-hidden="true" class="mx-auto opacity-20"><text x="0" y="45" fill="#a1a1aa" font-size="60" font-family="sans-serif">“”</text></svg>
+        </figure>
+        <figure class="bg-white rounded-md p-6 shadow-sm">
+          <p class="text-gray-600 mb-6 text-sm sm:text-base">Lorem ipsum dolor sit amet, adhuc nulla definiebas mei ad, ei doming aperiam delicata est. Lorem ipsum dolor sit amet.</p>
+          <figcaption class="font-semibold text-xs sm:text-sm text-green-600">TEHNOLOGIES</figcaption>
+          <p class="font-normal text-gray-900 tracking-wide mb-3">a g e n u s</p>
+          <svg width="150" height="55" fill="none" aria-hidden="true" class="mx-auto opacity-20"><text x="0" y="45" fill="#a1a1aa" font-size="60" font-family="sans-serif">“”</text></svg>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Enjoy reading newsletters intro -->
+    <section aria-label="Enjoy reading newsletters introduction" class="text-center max-w-3xl mx-auto px-6 mb-14">
+      <h2 class="text-2xl font-light mb-2">Enjoy reading newsletters</h2>
+      <p class="text-gray-600">Read valuable, high-quality content based on your intes[ts] and expertise</p>
+    </section>
+
+    <!-- User Testimonials Carousel -->
+    <section aria-label="User testimonials" class="max-w-6xl mx-auto px-6 mb-24">
+      <h3 class="text-center font-semibold text-green-600 mb-8">Join 1000+ Happy Premium Users</h3>
+      <div class="flex gap-6 overflow-x-auto scrollbar-hide snap-x snap-mandatory">
+        <!-- testimonial cards -->
+        <article class="bg-white rounded-lg shadow p-6 min-w-[280px] max-w-xs snap-center flex flex-col items-start gap-4">
+          <p class="text-gray-700 text-sm leading-relaxed flex-grow">
+            Lorem ipsum dolor sit amet, adhuc nulla definiebas mei ad, ei doming aperiam delicata est.
+          </p>
+          <div class="flex items-center gap-3">
+            <img 
+              src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/caf3d2e9-da6a-4115-a245-889ea89b0bd0.png" 
+              alt="Portrait of smiling woman with brown hair and dark eyes, named Savannah Miles, brand manager" 
+              class="w-12 h-12 rounded-full object-cover flex-shrink-0" 
+              onerror="this.style.display='none'"/>
+            <div>
+              <p class="font-semibold text-gray-900 leading-none">Savannah Miles</p>
+              <p class="text-xs text-gray-500">brand manager</p>
+            </div>
+          </div>
+        </article>
+        <article class="bg-white rounded-lg shadow p-6 min-w-[280px] max-w-xs snap-center flex flex-col items-start gap-4">
+          <p class="text-gray-700 text-sm leading-relaxed flex-grow">
+            Lorem ipsum dolor sit amet, adhuc nulla definiebas mei ad, ei doming aperiam delicata est.
+          </p>
+          <div class="flex items-center gap-3">
+            <img 
+              src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/9b1d4c9d-191a-4ac7-bc0d-11f9ffae5eed.png" 
+              alt="Portrait of smiling woman with brown hair and dark eyes, named Savannah Miles, brand manager" 
+              class="w-12 h-12 rounded-full object-cover flex-shrink-0" 
+              onerror="this.style.display='none'"/>
+            <div>
+              <p class="font-semibold text-gray-900 leading-none">Savannah Miles</p>
+              <p class="text-xs text-gray-500">brand manager</p>
+            </div>
+          </div>
+        </article>
+        <article class="bg-white rounded-lg shadow p-6 min-w-[280px] max-w-xs snap-center flex flex-col items-start gap-4">
+          <p class="text-gray-700 text-sm leading-relaxed flex-grow">
+            Lorem ipsum dolor sit amet, adhuc nulla definiebas mei ad, ei doming aperiam delicata est.
+          </p>
+          <div class="flex items-center gap-3">
+            <img 
+              src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/107278cb-6b83-4348-bff1-45db96608b3e.png" 
+              alt="Portrait of smiling woman with brown hair and dark eyes, named Savannah Miles, brand manager" 
+              class="w-12 h-12 rounded-full object-cover flex-shrink-0" 
+              onerror="this.style.display='none'"/>
+            <div>
+              <p class="font-semibold text-gray-900 leading-none">Savannah Miles</p>
+              <p class="text-xs text-gray-500">brand manager</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Subscription CTA Section -->
+    <section aria-label="Subscription call to action" class="bg-gray-900 text-white rounded-lg max-w-7xl mx-auto px-6 py-14 mb-16 flex flex-col md:flex-row items-center gap-10">
+      <div class="md:w-2/3 max-w-lg">
+        <h2 class="text-2xl font-semibold mb-3">Bring back the joy of reading newsletters</h2>
+        <p class="text-green-500 font-semibold mb-6">Subscribe and be ready for an amazing experience</p>
+        <ul class="list-none space-y-3 mb-7">
+          <li class="flex items-center gap-3">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-green-500 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7" /></svg>
+            <span>Save time and read your newsletters in one place.</span>
+          </li>
+          <li class="flex items-center gap-3">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-green-500 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7" /></svg>
+            <span>Organize your newsletter feed according to your interests.</span>
+          </li>
+          <li class="flex items-center gap-3">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-green-500 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7" /></svg>
+            <span>Forget about newsletters emails and focus only in reading.</span>
+          </li>
+        </ul>
+        <button class="bg-green-600 rounded-full px-8 py-3 font-semibold hover:bg-green-700 transition" type="button">SUBSCRIBE</button>
+      </div>
+      <div class="md:w-1/3 flex justify-center">
+        <img 
+          src="" 
+          alt="Stylized flat illustration of three overlapping browser windows presenting newsletters with green and white color scheme" 
+          class="max-w-full h-auto drop-shadow-lg" 
+          onerror="this.style.display='none'"/>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer aria-label="Footer" class="bg-gray-100 text-gray-700 py-12 mt-20 select-none">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 px-6 gap-12 mb-8">
+      <section>
+        <h4 class="font-semibold mb-3">Get started</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#" class="hover:text-green-600 transition">Blog</a></li>
+          <li><a href="#" class="hover:text-green-600 transition">Site Map</a></li>
+          <li><a href="#" class="hover:text-green-600 transition">F.A.Q.</a></li>
+        </ul>
+      </section>
+      <section id="pricing">
+        <h4 class="font-semibold mb-3">Pricing</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#" class="hover:text-green-600 transition">Bronze</a></li>
+          <li><a href="#" class="hover:text-green-600 transition">Silver</a></li>
+          <li><a href="#" class="hover:text-green-600 transition">Gold</a></li>
+        </ul>
+      </section>
+      <section>
+        <h4 class="font-semibold mb-3">Follow</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#" class="hover:text-green-600 transition">Facebook</a></li>
+          <li><a href="#" class="hover:text-green-600 transition">LinkedIn</a></li>
+          <li><a href="#" class="hover:text-green-600 transition">Twitter</a></li>
+        </ul>
+      </section>
+    </div>
+    <p class="text-xs text-center text-gray-500 mb-6">Data is a real-time snapshot. Data is delayed at least 15 mins. Data © Google, Chinaski and Natural products, Market and Analytics.</p>
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between text-xs text-white bg-green-600 rounded-t-lg rounded-b-lg py-4 select-text">
+      <div class="space-x-4 text-center md:text-left mb-2 md:mb-0">
+        <a href="#" class="hover:underline">Privacy Policy</a>
+        <a href="#" class="hover:underline">Personal Information</a>
+        <a href="#" class="hover:underline">Terms of Service</a>
+      </div>
+      <div class="font-extrabold tracking-tight text-center md:text-right">2025 <span class="font-normal">NEWSLETTER</span><span class="text-black font-normal"></span></div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      if (mobileMenu.classList.contains('hidden')) {
+        mobileMenu.classList.remove('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'true');
+      } else {
+        mobileMenu.classList.add('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+      }
+    });
+
+    // Close mobile menu when clicking outside
+    document.addEventListener('click', (e) => {
+      if (!mobileMenu.contains(e.target) && !mobileMenuBtn.contains(e.target)) {
+        mobileMenu.classList.add('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+      }
+    });
+  </script>
+</body>
+</html>
+
+
+
+
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/AbinSurendran/figma-design-template.git
+git push -u origin main
